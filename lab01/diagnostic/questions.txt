@@ -1,0 +1,3 @@
+What is an intelligent agent?
+What does PEAS stand for, and why is it useful when designing an agent?
+What is the difference between a fully observable and a partially observable environment?
