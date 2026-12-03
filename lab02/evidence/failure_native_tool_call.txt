@@ -1,0 +1,10 @@
+Model: groq/openai/gpt-oss-20b
+Question: I have GHS 1,200. I want 4 bags of rice at GHS 185 each and 3 gallons of oil at GHS 95 each. How much will I have left?
+
+--- step 1 ---
+[agent] Model call failed: litellm.BadRequestError: GroqException - {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generation":"{\"name\": \"calculator\", \"arguments\": {\"expression\":\"4*185 + 3*95\"}}"}}
+
+
+Final answer: (stopped: model call failed: litellm.BadRequestError: GroqException - {"error":{"message":"Tool choice is none, but model called a tool","type":"invalid_request_error","code":"tool_use_failed","failed_generation":"{\"name\": \"calculator\", \"arguments\": {\"expression\":\"4*185 + 3*95\"}}"}}
+)
+Total tokens: 0

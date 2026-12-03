@@ -1,0 +1,19 @@
+Model: groq/openai/gpt-oss-20b
+Question: rice 4 185 oil 3 95 got 1200 how much left??
+
+--- step 1 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 4*185 + 3*95
+Observation: 1025
+--- step 2 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 1200-1025
+Observation: 175
+--- step 3 ---
+Action: finish
+Action Input: You will have GHS 175 left.
+
+Final answer: You will have GHS 175 left.
+Total tokens: 520

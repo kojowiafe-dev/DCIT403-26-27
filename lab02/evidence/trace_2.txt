@@ -1,0 +1,45 @@
+Model: groq/openai/gpt-oss-20b
+Question: In what year was Kwame Nkrumah born, and how many years before 2026 was that?
+
+--- step 1 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: wiki_lookup
+Action Input: Kwame Nkrumah
+Observation: Kwame Nkrumah was a Ghanaian politician, political theorist and revolutionary. He served as Prime Minister of the Gold Coast from 1952 until 1957, when it gained independence from the United Kingdom. He was then the first prime minister and then the president when the country became Ghana from 1957 until he was deposed in 1966 in a coup d'état. An influential advocate of Pan-Africanism, Nkrumah was a founding member of the Organisation of African Unity (OAU) and winner of the Lenin Peace Prize from the Soviet Union in 1962.
+--- step 2 ---
+[agent] Rate limit hit; waiting 13s and retrying.
+Observation: Your reply was empty. Your reply could not be parsed. Reply with exactly three lines:
+Thought: <your reasoning>
+Action: calculator | wiki_lookup | finish
+Action Input: <input>
+--- step 3 ---
+[agent] Rate limit hit; waiting 9s and retrying.
+[agent] Rate limit hit; waiting 12s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: wiki_lookup
+Action Input: Kwame Nkrumah
+Observation: You already ran this exact action; its result is above. Use that result, or choose a different action.
+--- step 4 ---
+[agent] Rate limit hit; waiting 20s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: wiki_lookup
+Action Input: Kwame Nkrumah
+Observation: You already ran this exact action; its result is above. Use that result, or choose a different action.
+--- step 5 ---
+[agent] Rate limit hit; waiting 16s and retrying.
+[agent] Provider could not parse the model's output.
+Observation: Your reply was empty. Your reply could not be parsed. Reply with exactly three lines:
+Thought: <your reasoning>
+Action: calculator | wiki_lookup | finish
+Action Input: <input>
+--- step 6 ---
+[agent] Rate limit hit; waiting 17s and retrying.
+[agent] Provider could not parse the model's output.
+Observation: Your reply was empty. Your reply could not be parsed. Reply with exactly three lines:
+Thought: <your reasoning>
+Action: calculator | wiki_lookup | finish
+Action Input: <input>
+[agent] Reached max_steps=6 without finishing.
+
+Final answer: (stopped: reached the step limit without an answer)
+Total tokens: 2633

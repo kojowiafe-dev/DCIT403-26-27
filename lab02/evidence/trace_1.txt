@@ -1,0 +1,27 @@
+Model: groq/openai/gpt-oss-20b
+Question: I have GHS 1,200. I want 4 bags of rice at GHS 185 each and 3 gallons of oil at GHS 95 each. How much will I have left?
+
+--- step 1 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 4*185 + 3*95}
+Observation: Error: unmatched '}' (<unknown>, line 1)
+--- step 2 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 4*185 + 3*95
+Observation: 1025
+--- step 3 ---
+[agent] Rate limit hit; waiting 10s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 1200-1025
+Observation: 175
+--- step 4 ---
+[agent] Rate limit hit; waiting 8s and retrying.
+[agent] Rate limit hit; waiting 7s and retrying.
+Action: finish
+Action Input: You will have GHS 175 left.
+
+Final answer: You will have GHS 175 left.
+Total tokens: 585

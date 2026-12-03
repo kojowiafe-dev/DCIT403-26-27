@@ -1,0 +1,35 @@
+Model: groq/openai/gpt-oss-20b
+Question: According to Wikipedia, what is Ghana's area in square kilometres, and what is the average area of each of its 16 regions?
+
+--- step 1 ---
+[agent] Model emitted a native function call; recovered it as:
+Action: wiki_lookup
+Action Input: Ghana
+Observation: Ghana, officially the Republic of Ghana, is a country in West Africa. It is situated with the Gulf of Guinea and the Atlantic Ocean to the south, and shares borders with Ivory Coast to the west, Burkina Faso to the north, and Togo to the east. Ghana covers an area of 239,567 km2 (92,497 sq mi), spanning various ecologies, from coastal savannas to tropical rainforests. With over 35 million inhabitants, Ghana is the thirteenth-most populous country in Africa, and the second-most populous country in West Africa. The capital and most populous city is Accra.
+--- step 2 ---
+[agent] Model emitted a native function call that could not be recovered.
+Observation: Your reply was empty. Your reply could not be parsed. Reply with exactly three lines:
+Thought: <your reasoning>
+Action: calculator | wiki_lookup | finish
+Action Input: <input>
+--- step 3 ---
+[agent] Provider could not parse the model's output.
+Observation: Your reply was empty. Your reply could not be parsed. Reply with exactly three lines:
+Thought: <your reasoning>
+Action: calculator | wiki_lookup | finish
+Action Input: <input>
+--- step 4 ---
+[agent] Rate limit hit; waiting 4s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: calculator
+Action Input: 239567/16
+Observation: 14972.9375
+--- step 5 ---
+[agent] Rate limit hit; waiting 16s and retrying.
+[agent] Rate limit hit; waiting 4s and retrying.
+Thought: The Wikipedia page states Ghana covers an area of 239,567 km². Dividing this by 16 regions gives an average area of 14,972.9375 km² per region.  
+Action: finish  
+Action Input: Ghana’s area is 239,567 km², and the average area of each of its 16 regions is approximately 14,972.94 km².
+
+Final answer: Ghana’s area is 239,567 km², and the average area of each of its 16 regions is approximately 14,972.94 km².
+Total tokens: 898

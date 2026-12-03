@@ -1,0 +1,15 @@
+Model: groq/openai/gpt-oss-20b
+Question: What does Wikipedia say about the Makola Flying Yam Festival of 1823?
+
+--- step 1 ---
+[agent] Rate limit hit; waiting 6s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: wiki_lookup
+Action Input: Makola Flying Yam Festival
+Observation: No Wikipedia page found for 'Makola Flying Yam Festival'.
+--- step 2 ---
+Action: finish
+Action Input: Wikipedia does not have a page titled “Makola Flying Yam Festival.” Therefore, there is no Wikipedia information available on that event.
+
+Final answer: Wikipedia does not have a page titled “Makola Flying Yam Festival.” Therefore, there is no Wikipedia information available on that event.
+Total tokens: 556

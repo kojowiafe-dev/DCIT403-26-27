@@ -1,0 +1,11 @@
+Model: groq/openai/gpt-oss-20b
+Question: Say a friendly one-sentence greeting to a customer at my shop.
+
+--- step 1 ---
+[agent] Rate limit hit; waiting 10s and retrying.
+[agent] Model emitted a native function call; recovered it as:
+Action: finish
+Action Input: Welcome! How can I help you today?
+
+Final answer: Welcome! How can I help you today?
+Total tokens: 0
